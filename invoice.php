@@ -2,7 +2,7 @@
 require 'config.php';
 
 // Input validation
- $ref_id = filter_input(INPUT_GET, 'ref_id', FILTER_SANITIZE_STRING);
+$name = filter_input(INPUT_POST, 'name', FILTER_SANITIZE_FULL_SPECIAL_CHARS);
 if (empty($ref_id)) {
     die('No reference ID provided');
 }
