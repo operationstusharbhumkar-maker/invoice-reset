@@ -1,0 +1,1138 @@
+
+[FALLBACK TEXT] Reason: PDF URL not HTTPS
+Payload: {"campaignId":"","phoneNumber":"917057988551","callbackData":"TTC1782558530","parameters":[{"name":"name","value":"prasad shinde"},{"name":"course","value":"trade multiplaer basic"},{"name":"amount","value":"\u20b915500"},{"name":"payment_id","value":"pay_T6dJygdRYWpJ0t"},{"name":"ref_id","value":"TTC1782558530"},{"name":"batch","value":"27 Jul. 2026"}]}
+Fallback Response (HTTP 400): {"result": false, "message": "Please correct the following error - Invalid 'type' value. Valid values are Template, Text, Image, Document, Audio, Video, OrderDetails, InteractiveButton, InteractiveList, InteractiveProductList, InteractiveCtaUrl, Flow, Sticker"}
+
+[TEXT FALLBACK] PDF HTTP 404
+Payload: {"phoneNumber":"917057988551","callbackData":"TTC1782558530","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782558530","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] PDF HTTP 404
+Payload: {"phoneNumber":"917057988551","callbackData":"TTC1782558530","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782558530","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] PDF HTTP 404
+Payload: {"phoneNumber":"917057988551","callbackData":"TTC1782558530","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782558530","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Mobile: 919684808200
+Payload: {"phoneNumber":"919684808200","callbackData":"TTC1782562461","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782562461","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Mobile: 917057988551
+Payload: {"phoneNumber":"917057988551","callbackData":"TTC1782562645","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782562645","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Mobile: 917057988551
+Payload: {"phoneNumber":"917057988551","callbackData":"TTC1782562645","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782562645","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Mobile: 919684808200
+Payload: {"phoneNumber":"919684808200","callbackData":"TTC1782562840","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782562840","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: 9684808200
+Payload: {"phoneNumber":{"countryCode":"+91","phone":"9684808200"},"callbackData":"TTC1782563448","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782563448","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: 9684808200
+Payload: {"phoneNumber":{"phone":"9684808200"},"callbackData":"TTC1782563448","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782563448","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: 9684808200
+Payload: {"phoneNumber":{"phone":"9684808200"},"callbackData":"TTC1782563448","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782563448","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: 9684808200
+Payload: {"phoneNumber":{"phone":"9684808200"},"callbackData":"TTC1782563762","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782563762","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +919684808200
+Payload: {"phoneNumber":"+919684808200","callbackData":"TTC1782564163","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782564163","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+--- TEXT FALLBACK ---
+Reason: PDF HTTP 404
+Payload: {"phoneNumber":"9684808200","countryCode":"91","callbackData":"TTC1782564163","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782564163","27 Jul. 2026"]}}
+Text HTTP: 400 | Response: {"result": false, "message": "Please correct the following error - No approved template found with name 'payment_confirmation' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+
+--- TEXT FALLBACK ---
+Reason: PDF HTTP 404
+Payload: {"phoneNumber":"9684808200","countryCode":"91","callbackData":"TTC1782564163","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782564163","27 Jul. 2026"]}}
+Text HTTP: 400 | Response: {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_document' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+
+--- TEXT FALLBACK ---
+Reason: PDF HTTP 404
+Payload: {"phoneNumber":"9684808200","countryCode":"91","callbackData":"TTC1782564687","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782564687","27 Jul. 2026"]}}
+Text HTTP: 400 | Response: {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_document' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +919684808200
+Payload: {"phoneNumber":"+919684808200","callbackData":"TTC1782564687","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782564687","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +919684808200
+Payload: {"phoneNumber":"+919684808200","callbackData":"TTC1782564687","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782564687","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +919684808200
+Payload: {"phoneNumber":"+919684808200","callbackData":"TTC1782564687","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782564687","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +919684808200
+Payload: {"phoneNumber":"+919684808200","callbackData":"TTC1782564687","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782564687","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +919684808200
+Payload: {"phoneNumber":"+919684808200","callbackData":"TTC1782565130","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782565130","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Country Code: +91 | Phone: 9684808200
+Payload: {"countryCode":"+91","phoneNumber":"9684808200","callbackData":"TTC1782565130","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782565130","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_document' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Country Code: +91 | Phone: 9684808200
+Payload: {"countryCode":"+91","phoneNumber":"9684808200","callbackData":"TTC1782565606","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782565606","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_document' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +919684808200
+Payload: {"phoneNumber":"+919684808200","callbackData":"TTC1782565606","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782565606","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +919684808200
+Payload: {"phoneNumber":"+919684808200","callbackData":"TTC1782708812","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782708812","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +919684808200
+Payload: {"phoneNumber":"+919684808200","callbackData":"TTC1782708812","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782708812","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: 9684808200
+Payload: {"phoneNumber":"9684808200","callbackData":"TTC1782708812","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782708812","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: 9684808200
+Payload: {"phoneNumber":"9684808200","callbackData":"TTC1782709468","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782709468","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: 7057988551
+Payload: {"phoneNumber":"7057988551","callbackData":"TTC1782709833","type":"Template","template":{"name":"invoice_document","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782709833","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[TEXT FALLBACK] Reason: PDF HTTP 404
+Phone: +917057988551
+Payload: {"phoneNumber":"+917057988551","callbackData":"TTC1782709833","type":"Template","template":{"name":"payment_confirmation","languageCode":"en","bodyValues":["prasad shinde","trade multiplaer basic","\u20b915500","TTC1782709833","27 Jul. 2026"]}}
+Text Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+[FALLBACK TEXT] Reason: PDF URL not HTTPS
+Payload: {"campaignId":"","phoneNumber":"917057988551","callbackData":"TTC1782709833","parameters":[{"name":"name","value":"prasad shinde"},{"name":"course","value":"trade multiplaer basic"},{"name":"amount","value":"\u20b915500"},{"name":"payment_id","value":"pay_T7KHn2ldp6keRA"},{"name":"ref_id","value":"TTC1782709833"},{"name":"batch","value":"27 Jul. 2026"}]}
+Fallback Response (HTTP 400): {"result": false, "message": "Please correct the following error - Invalid 'type' value. Valid values are Template, Text, Image, Document, Audio, Video, OrderDetails, InteractiveButton, InteractiveList, InteractiveProductList, InteractiveCtaUrl, Flow, Sticker"}
+2026-06-29 07:22:23 Fallback Payload: {
+    "campaignId": "",
+    "phoneNumber": "917057988551",
+    "callbackData": "TTC1782709833",
+    "parameters": [
+        {
+            "name": "name",
+            "value": "prasad shinde"
+        },
+        {
+            "name": "course",
+            "value": "trade multiplaer basic"
+        },
+        {
+            "name": "amount",
+            "value": "\u20b915500"
+        },
+        {
+            "name": "payment_id",
+            "value": "pay_T7KTpHBiecn9Qz"
+        },
+        {
+            "name": "ref_id",
+            "value": "TTC1782709833"
+        },
+        {
+            "name": "batch",
+            "value": "27 Jul. 2026"
+        }
+    ]
+}
+2026-06-29 07:22:23 Fallback Response (HTTP 400): {"result": false, "message": "Please correct the following error - Invalid 'type' value. Valid values are Template, Text, Image, Document, Audio, Video, OrderDetails, InteractiveButton, InteractiveList, InteractiveProductList, InteractiveCtaUrl, Flow, Sticker"}
+
+2026-06-29 07:23:50 Fallback Payload: {
+    "campaignId": "",
+    "phoneNumber": "919684808200",
+    "callbackData": "TTC1782710604",
+    "parameters": [
+        {
+            "name": "name",
+            "value": "prasad shinde"
+        },
+        {
+            "name": "course",
+            "value": "trade multiplaer basic"
+        },
+        {
+            "name": "amount",
+            "value": "\u20b915500"
+        },
+        {
+            "name": "payment_id",
+            "value": "pay_T7KVKJm8sGmEYq"
+        },
+        {
+            "name": "ref_id",
+            "value": "TTC1782710604"
+        },
+        {
+            "name": "batch",
+            "value": "27 Jul. 2026"
+        }
+    ]
+}
+2026-06-29 07:23:50 Fallback Response (HTTP 400): {"result": false, "message": "Please correct the following error - Invalid 'type' value. Valid values are Template, Text, Image, Document, Audio, Video, OrderDetails, InteractiveButton, InteractiveList, InteractiveProductList, InteractiveCtaUrl, Flow, Sticker"}
+
+2026-06-29 07:32:11 Payload: {
+    "phoneNumber": "919684808200",
+    "callbackData": "TTC1782711096",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 11096",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782711096"
+        ]
+    }
+}
+
+2026-06-29 07:32:11 Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+2026-06-29 07:41:32 Original mobile: '9684808200' | Cleaned: '9684808200' (Length: 10)
+2026-06-29 07:41:32 Final mobile sent to API: 919684808200
+2026-06-29 07:41:32 Payload: {
+    "phoneNumber": "919684808200",
+    "callbackData": "TTC1782711096",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 11096",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782711096"
+        ]
+    }
+}
+
+2026-06-29 07:41:32 Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+2026-06-29 07:48:00 Mobile sent to API: '9684808200'
+2026-06-29 07:48:00 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782711096",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 11096",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782711096"
+        ]
+    }
+}
+
+2026-06-29 07:48:01 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 08:34:49 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 08:34:59 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 08:49:38 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 08:49:39 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 08:50:23 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 08:50:24 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 08:52:25 Mobile sent to API: '9684808200'
+2026-06-29 08:52:25 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 08:52:25 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 08:52:55 Original mobile: '9684808200' | Cleaned: '9684808200' (Length: 10)
+2026-06-29 08:52:55 Final mobile sent to API: 919684808200
+2026-06-29 08:52:55 Payload: {
+    "phoneNumber": "919684808200",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 08:52:55 Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+2026-06-29 08:53:22 Payload: {
+    "phoneNumber": "919684808200",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 08:53:22 Response (HTTP 400): {"result": false, "message": "Please correct the following error - 'countryCode' is not valid"}
+
+2026-06-29 08:53:55 Fallback Payload: {
+    "campaignId": "",
+    "phoneNumber": "919684808200",
+    "callbackData": "TTC1782714829",
+    "parameters": [
+        {
+            "name": "name",
+            "value": "prasad shinde"
+        },
+        {
+            "name": "course",
+            "value": "trade multiplaer basic"
+        },
+        {
+            "name": "amount",
+            "value": "\u20b915500"
+        },
+        {
+            "name": "payment_id",
+            "value": "pay_T7Li1G6vAsTkqw"
+        },
+        {
+            "name": "ref_id",
+            "value": "TTC1782714829"
+        },
+        {
+            "name": "batch",
+            "value": "27 Jul. 2026"
+        }
+    ]
+}
+2026-06-29 08:53:55 Fallback Response (HTTP 400): {"result": false, "message": "Please correct the following error - Invalid 'type' value. Valid values are Template, Text, Image, Document, Audio, Video, OrderDetails, InteractiveButton, InteractiveList, InteractiveProductList, InteractiveCtaUrl, Flow, Sticker"}
+
+2026-06-29 08:56:40 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 08:56:41 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 09:09:47 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 09:09:48 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 09:10:31 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 09:10:32 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 09:22:14 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 09:22:14 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 09:24:32 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 09:24:33 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 09:24:59 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 09:25:00 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 09:27:25 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 14829",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 09:27:26 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 09:49:48 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782719357",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 19357",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782719357"
+        ]
+    }
+}
+
+2026-06-29 09:49:48 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 10:09:50 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782719357",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S-0001",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782719357"
+        ]
+    }
+}
+
+2026-06-29 10:09:50 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 10:10:58 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782719357",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 19357",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782719357"
+        ]
+    }
+}
+
+2026-06-29 10:10:58 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 10:11:51 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782719357",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 19357",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782719357"
+        ]
+    }
+}
+
+2026-06-29 10:11:51 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 10:12:35 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782719357",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 19357",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782719357"
+        ]
+    }
+}
+
+2026-06-29 10:12:36 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 10:14:39 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782719357",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 19357",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782719357"
+        ]
+    }
+}
+
+2026-06-29 10:14:39 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 10:19:00 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782719357",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "S - 19357",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782719357"
+        ]
+    }
+}
+
+2026-06-29 10:19:01 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 10:31:21 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0001",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 10:31:21 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 11:44:46 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0002",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 11:44:46 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 11:50:13 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0003",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 11:50:13 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 13:28:47 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782714829",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0004",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782714829"
+        ]
+    }
+}
+
+2026-06-29 13:28:47 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 13:46:32 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782733558",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0005",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782733558"
+        ]
+    }
+}
+
+2026-06-29 13:46:33 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 13:47:52 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782733558",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0006",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782733558"
+        ]
+    }
+}
+
+2026-06-29 13:47:52 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 13:59:00 Payload: {
+    "phoneNumber": "9405827394",
+    "countryCode": "+91",
+    "callbackData": "TTC1782734314",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0007",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782734314"
+        ]
+    }
+}
+
+2026-06-29 13:59:01 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 14:03:32 Payload: {
+    "phoneNumber": "9405827394",
+    "countryCode": "+91",
+    "callbackData": "TTC1782734314",
+    "type": "Template",
+    "template": {
+        "name": " invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0008",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782734314"
+        ]
+    }
+}
+
+2026-06-29 14:03:33 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name ' invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 14:04:33 Payload: {
+    "phoneNumber": "9405827394",
+    "countryCode": "+91",
+    "callbackData": "TTC1782734314",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link ",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0009",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782734314"
+        ]
+    }
+}
+
+2026-06-29 14:04:34 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link ' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 14:05:26 Payload: {
+    "phoneNumber": "9405827394",
+    "countryCode": "+91",
+    "callbackData": "TTC1782734314",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0010",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782734314"
+        ]
+    }
+}
+
+2026-06-29 14:05:26 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 14:06:52 Payload: {
+    "phoneNumber": "9405827394",
+    "countryCode": "+91",
+    "callbackData": "TTC1782734314",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0011",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782734314"
+        ]
+    }
+}
+
+2026-06-29 14:06:53 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 14:24:08 Payload: {
+    "phoneNumber": "9405827394",
+    "countryCode": "+91",
+    "callbackData": "TTC1782734314",
+    "type": "Template",
+    "template": {
+        "name": "invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0012",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782734314"
+        ]
+    }
+}
+
+2026-06-29 14:24:08 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name 'invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-29 14:29:47 Payload: {
+    "phoneNumber": "9405827394",
+    "countryCode": "+91",
+    "callbackData": "TTC1782734314",
+    "type": "Template",
+    "template": {
+        "name": "_invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0013",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782734314"
+        ]
+    }
+}
+
+2026-06-29 14:29:48 Response (HTTP 201): {"result":true,"message":"Message queued for sending via Interakt. Check webhook for delivery status","id":"9fd29234-ecf2-4347-9672-1588f49ddff8"}
+
+2026-06-29 14:35:15 Payload: {
+    "phoneNumber": "9225085189",
+    "countryCode": "+91",
+    "callbackData": "TTC1782736481",
+    "type": "Template",
+    "template": {
+        "name": "_invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "Test",
+            "ADVANCE",
+            "\u20b955500",
+            "27JUL-0014",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782736481"
+        ]
+    }
+}
+
+2026-06-29 14:35:16 Response (HTTP 201): {"result":true,"message":"Message queued for sending via Interakt. Check webhook for delivery status","id":"28839ed4-f3ec-4b54-a0fd-ab028ac3ad89"}
+
+2026-06-29 14:49:51 Payload: {
+    "phoneNumber": "9405827394",
+    "countryCode": "+91",
+    "callbackData": "TTC1782734314",
+    "type": "Template",
+    "template": {
+        "name": "_invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "prasad shinde",
+            "trade multiplaer basic",
+            "\u20b915500",
+            "27JUL-0015",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782734314"
+        ]
+    }
+}
+
+2026-06-29 14:49:53 Response (HTTP 201): {"result":true,"message":"Message queued for sending via Interakt. Check webhook for delivery status","id":"903d5e36-90c1-49bb-a99c-f3a999361d4f"}
+
+2026-06-30 07:38:38 Payload: {
+    "phoneNumber": "7498627089",
+    "countryCode": "+91",
+    "callbackData": "TTC1782797829",
+    "type": "Template",
+    "template": {
+        "name": "_invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "Aruna Gadepatil  ",
+            "studant ",
+            "\u20b91500",
+            "27JUL-0016",
+            "27 Jul. 2026",
+            "https:\/\/docs.google.com\/forms\/d\/e\/1FAIpQLSfoR4hQ7Tg0OTnUN8OeYKlyTzZGSR8T0hS61Brphe7Q-HRVYA\/viewform"
+        ]
+    }
+}
+
+2026-06-30 07:38:38 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name '_invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-30 07:39:44 Payload: {
+    "phoneNumber": "7498627089",
+    "countryCode": "+91",
+    "callbackData": "TTC1782797829",
+    "type": "Template",
+    "template": {
+        "name": "_invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "Aruna Gadepatil  ",
+            "studant ",
+            "\u20b91500",
+            "27JUL-0017",
+            "27 Jul. 2026",
+            "https:\/\/docs.google.com\/forms\/d\/e\/1FAIpQLSfoR4hQ7Tg0OTnUN8OeYKlyTzZGSR8T0hS61Brphe7Q-HRVYA\/viewform"
+        ]
+    }
+}
+
+2026-06-30 07:39:44 Response (HTTP 400): {"result": false, "message": "Please correct the following error - No approved template found with name '_invoice_with_link' and language 'en'. Please re-sync on Interakt dashboard and try again"}
+
+2026-06-30 07:55:10 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782798879",
+    "type": "Template",
+    "template": {
+        "name": "_invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "Nikhil Honkalaskar",
+            "trade multiplier basic ",
+            "\u20b915500",
+            "27JUL-0018",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782798879",
+            "https:\/\/docs.google.com\/forms\/d\/e\/1FAIpQLSfoR4hQ7Tg0OTnUN8OeYKlyTzZGSR8T0hS61Brphe7Q-HRVYA\/viewform"
+        ]
+    }
+}
+
+2026-06-30 07:55:11 Response (HTTP 201): {"result":true,"message":"Message queued for sending via Interakt. Check webhook for delivery status","id":"461517cd-5ab2-405a-bfe4-a69880528e2b"}
+
+2026-06-30 08:11:12 Payload: {
+    "phoneNumber": "9684808200",
+    "countryCode": "+91",
+    "callbackData": "TTC1782798879",
+    "type": "Template",
+    "template": {
+        "name": "_invoice_with_link",
+        "languageCode": "en",
+        "bodyValues": [
+            "Nikhil Honkalaskar",
+            "trade multiplier basic ",
+            "\u20b915500",
+            "27JUL-0019",
+            "27 Jul. 2026",
+            "http:\/\/192.168.1.124\/invoice%20reset\/invoice.php?ref_id=TTC1782798879",
+            "https:\/\/docs.google.com\/forms\/d\/e\/1FAIpQLSfoR4hQ7Tg0OTnUN8OeYKlyTzZGSR8T0hS61Brphe7Q-HRVYA\/viewform"
+        ]
+    }
+}
+
+2026-06-30 08:11:13 Response (HTTP 201): {"result":true,"message":"Message queued for sending via Interakt. Check webhook for delivery status","id":"0837d491-4451-459c-952d-925ecf4c213c"}
+

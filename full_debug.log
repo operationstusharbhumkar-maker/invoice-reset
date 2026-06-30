@@ -1,0 +1,44 @@
+
+======================================================================
+TIME: 2026-06-27 13:24:56
+======================================================================
+Base URL: http://192.168.1.124/invoice%20reset
+Payment ID: pay_T6dJygdRYWpJ0t
+Ref ID: TTC1782558530
+Razorpay Response: HTTP 200 | Status: authorized
+Payment Verified: YES
+Fetching customer from: https://uqejdqtwxpvgpolybtkg.supabase.co/rest/v1/customers?ref_id=eq.TTC1782558530&select=*
+Customer Found: prasad shinde | Mobile: 7057988551
+Supabase updated: payment_status=paid
+--- Starting PDF & Messaging ---
+Step 1: Generating PDF...
+Step 2: PDF Generated - Invoice No: S - 58530
+Step 3: PDF URL: http://192.168.1.124/invoice%20reset/invoices/Invoice_S58530.pdf
+Step 4: Is HTTPS? NO ❌ CRITICAL!
+Step 5: Sending Email...
+Step 6: Email Result: ✅ Sent with PDF!
+Step 7: WhatsApp PDF cannot be sent (not HTTPS)
+Step 8: Falling back to TEXT ONLY WhatsApp...
+Step 9: Text Fallback Result: ❌ Need HTTPS | Fallback: ❌ Text failed: {"result": false, "message": "Please correct the f
+
+======================================================================
+TIME: 2026-06-29 07:12:40
+======================================================================
+Base URL: http://ample-fantasize-cognitive.ngrok-free.dev/invoice%20reset
+Payment ID: pay_T7KHn2ldp6keRA
+Ref ID: TTC1782709833
+Razorpay Response: HTTP 200 | Status: authorized
+Payment Verified: YES
+Fetching customer from: https://uqejdqtwxpvgpolybtkg.supabase.co/rest/v1/customers?ref_id=eq.TTC1782709833&select=*
+Customer Found: prasad shinde | Mobile: 7057988551
+Supabase updated: payment_status=paid
+--- Starting PDF & Messaging ---
+Step 1: Generating PDF...
+Step 2: PDF Generated - Invoice No: S - 09833
+Step 3: PDF URL: http://ample-fantasize-cognitive.ngrok-free.dev/invoice%20reset/invoices/Invoice_S09833.pdf
+Step 4: Is HTTPS? NO ❌ CRITICAL!
+Step 5: Sending Email...
+Step 6: Email Result: ✅ Sent with PDF!
+Step 7: WhatsApp PDF cannot be sent (not HTTPS)
+Step 8: Falling back to TEXT ONLY WhatsApp...
+Step 9: Text Fallback Result: ❌ Need HTTPS | Fallback: ❌ Text failed: {"result": false, "message": "Please correct the f
